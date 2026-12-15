@@ -85,7 +85,7 @@ GitHub Repository
        v
  Validation Results
  
- GitHub integration, Databricks Job execution and automated job failure detection have been successfully implemented. Jenkins integration is in progress.
+ GitHub integration, Databricks Job execution and automated job failure detection have been successfully implemented. 
 **Data Privacy**
 This project is developed for learning and demonstration purposes using synthetic healthcare datasets. No real patient information or protected health information is used.
 
